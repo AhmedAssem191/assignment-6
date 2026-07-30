@@ -1,0 +1,12 @@
+{
+  "name": "retail-store-setup",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/setup.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.12.0"
+  }
+}

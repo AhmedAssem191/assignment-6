@@ -1,0 +1,13 @@
+{
+  "name": "retail-store",
+  "version": "1.0.0",
+  "description": "Simple retail store inventory and sales queries using MySQL.",
+  "main": "queries.js",
+  "scripts": {
+    "seed": "node db/seed.js",
+    "queries": "node queries.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
